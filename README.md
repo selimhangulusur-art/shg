@@ -1,2 +1,0 @@
-# shg
-Proje Yönetim SHG
