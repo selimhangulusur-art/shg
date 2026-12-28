@@ -1,4 +1,4 @@
-const S='shg-23e3bd997064',D=["./","./assets/sql-wasm-browser-Bu87Kycj.wasm","./assets/style-CIlx5Sfp.css","./assets/web-Z0NHa1Yc.js","./manifest.webmanifest","./simge-180.png","./simge-192.png","./simge-512.png"];
+const S='shg-3054b625a939',D=["./","./assets/sql-wasm-browser-Bu87Kycj.wasm","./assets/style-BvlLY73C.css","./assets/web-rxNX5Cfw.js","./manifest.webmanifest","./simge-180.png","./simge-192.png","./simge-512.png"];
 self.addEventListener('install',(o)=>o.waitUntil(caches.open(S).then((c)=>c.addAll(D.map((u)=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',(o)=>o.waitUntil(caches.keys().then((l)=>Promise.all(l.filter((k)=>k.startsWith('shg-')&&k!==S).map((k)=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',(o)=>{const r=o.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;
